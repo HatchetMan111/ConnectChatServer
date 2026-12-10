@@ -1,4 +1,4 @@
-# 💬 ConnectChats-Proxmox — LXC-Installer
+# 💬 ConnectChatServer — LXC-Installer
 
 [![ConnectChats](https://img.shields.io/badge/ConnectChats-Selfhost-blue)](https://github.com/ConnectChats/ConnectChats)
 [![Lizenz Installer](https://img.shields.io/badge/Installer-MIT-green)](LICENSE)
@@ -12,17 +12,13 @@ im Stil der Proxmox VE Community Scripts.
 ## Einzeiler
 
 ```bash
-bash -c "$(wget -qLO - https://raw.githubusercontent.com/HatchetMan111/ConnectChats-Proxmox/main/install/connectchats.sh)"
+bash -c "$(wget -qLO - https://raw.githubusercontent.com/HatchetMan111/ConnectChatServer/main/install/connectchats.sh)"
 ```
 
 Das Script muss **auf dem Proxmox-Host** (als root) ausgeführt werden.
 
-> **Bis das Repo `HatchetMan111/ConnectChats-Proxmox` auf GitHub existiert**, läuft der Installer
-> von einer lokalen Kopie: Ordner auf den Proxmox-Host kopieren und mit Asset-Verzeichnis starten:
->
-> ```bash
-> CONNECTCHATS_ASSET_DIR=$PWD/install bash install/connectchats.sh
-> ```
+> Offline-/Kopie-Start (ohne GitHub): Ordner auf den Proxmox-Host kopieren und mit
+> Asset-Verzeichnis starten: `CONNECTCHATS_ASSET_DIR=$PWD/install bash install/connectchats.sh`
 
 ## Was passiert
 

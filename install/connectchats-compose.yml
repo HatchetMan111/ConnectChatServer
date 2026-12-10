@@ -1,4 +1,4 @@
-# 💬 ConnectChats — Compose-Datei (ConnectChats-Proxmox-Installer)
+# 💬 ConnectChats — Compose-Datei (ConnectChatServer-Installer)
 # Basis: offizielle Selfhost-Compose von ConnectChats (selfhost/ + Root-Compose),
 # Parameter übernommen: ghcr.io/connectchats/connectchats, Postgres 17, Port 8080.
 # Abweichungen (dokumentiert im README):

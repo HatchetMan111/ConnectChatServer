@@ -181,7 +181,7 @@ write_env() {
   [[ -n "$pg" && ${#pg} -ge 8 ]] || pg="$(openssl rand -hex 24)"
   info "Schreibe ${ENV_FILE} (APP_PORT=${PORT}, Image=${IMAGE_TAG}, PUBLIC_URL=${PUBLIC_URL:-<Host-Header>}) ..."
   {
-    echo "# Verwaltet vom ConnectChats-Proxmox-Installer — Secrets beim Update erhalten, NICHT von Hand aendern!"
+    echo "# Verwaltet vom ConnectChatServer-Installer — Secrets beim Update erhalten, NICHT von Hand aendern!"
     echo "# ENCRYPTION_SECRET unbedingt extern sichern (Passwortmanager) — ohne ihn oeffnen gespeicherte Nachrichten nicht."
     echo "ENCRYPTION_SECRET=${enc}"
     echo "ACCESS_TOKEN=${tok}"

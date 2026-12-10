@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #=============================================================================
-# 🧪 Harness für ConnectChats-Proxmox
+# 🧪 Harness für ConnectChatServer
 #-----------------------------------------------------------------------------
 # Outer läuft gegen Mocks (pct/pveam/pvesh/pvesm/ip/curl), das Inner-Script
 # läuft ECHT mit Pfad-Umschreibung (Gruben 14/15-Konvention). Läuft unter

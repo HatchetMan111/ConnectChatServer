@@ -3,7 +3,7 @@
 # 🏠 ConnectChats — Proxmox-VE-Installer (Community-Scripts-Stil)
 #-----------------------------------------------------------------------------
 # Einzeiler:
-#   bash -c "$(wget -qLO - https://raw.githubusercontent.com/HatchetMan111/ConnectChats-Proxmox/main/install/connectchats.sh)"
+#   bash -c "$(wget -qLO - https://raw.githubusercontent.com/HatchetMan111/ConnectChatServer/main/install/connectchats.sh)"
 #
 # Modi:
 #   (ohne Argument)      LXC erstellen + ConnectChats installieren
@@ -43,10 +43,10 @@ TELEGRAM_API_HASH="${TELEGRAM_API_HASH:-}"  # optional
 IMAGE_TAG="${CONNECTCHATS_IMAGE_TAG:-latest}"          # Docker-Image-Tag ghcr.io/connectchats/connectchats
 HOST_NS=""                                 # wird unten aus /etc/resolv.conf gefüllt
 
-RAW_BASE="https://raw.githubusercontent.com/HatchetMan111/ConnectChats-Proxmox/main"
+RAW_BASE="https://raw.githubusercontent.com/HatchetMan111/ConnectChatServer/main"
 INNER_URL="${RAW_BASE}/install/connectchats-inner.sh"
 COMPOSE_URL="${RAW_BASE}/install/connectchats-compose.yml"
-ONE_LINER='bash -c "$(wget -qLO - https://raw.githubusercontent.com/HatchetMan111/ConnectChats-Proxmox/main/install/connectchats.sh)"'
+ONE_LINER='bash -c "$(wget -qLO - https://raw.githubusercontent.com/HatchetMan111/ConnectChatServer/main/install/connectchats.sh)"'
 
 MODE="install"
 DEBUG="${DEBUG:-0}"
@@ -435,7 +435,7 @@ do_install() {
        --unprivileged "$UNPRIVILEGED" \
        --onboot 1 \
        --start 1 \
-       --description "${APP_DISPLAY} (ConnectChats-Proxmox-Installer)"; then
+       --description "${APP_DISPLAY} (ConnectChatServer-Installer)"; then
     die "pct create fehlgeschlagen — Fehler oben lesen (Storage/Template/ID/Netz prüfen)."
   fi
   ok "CT ${CT_ID} erstellt."
