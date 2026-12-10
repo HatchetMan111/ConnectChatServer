@@ -372,7 +372,7 @@ print_summary() {
   echo "╠══════════════════════════════════════════════════════════════════════╣"
   echo "║  Nächste Schritte:"
   echo "║   1. Passkey: Die Web-UI braucht HTTPS oder localhost (WebAuthn)."
-  echo "║      Schnelltest vom PC:  ssh -L ${PORT}:localhost:${PORT} root@${ip}"
+  echo "║      Schnelltest vom PC:  ssh -L ${PORT}:${ip}:${PORT} root@<Proxmox-Host-IP>"
   echo "║      dann http://localhost:${PORT} öffnen → Passkey anlegen."
   echo "║      Dauerhaft: Reverse-Proxy (Caddy/NPM) + PUBLIC_URL=https://<domain>"
   echo "║   2. ACCESS_TOKEN für MCP-KIs steht in der .env (s. u.) — kopieren!"

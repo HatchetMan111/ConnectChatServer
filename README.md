@@ -54,7 +54,7 @@ das nur in sicheren Kontexten — eine LAN-IP per HTTP geht **nicht**.
 - **Schnelltest** (vom eigenen PC):
 
   ```bash
-  ssh -L 8080:localhost:8080 root@<CT-IP>
+  ssh -L 8080:<CT-IP>:8080 root@<Proxmox-Host-IP>   # Tunnel via Proxmox-Host (CT-root hat kein Login-Passwort/Key)
   ```
 
   dann `http://localhost:8080` im Browser öffnen → Passkey anlegen.

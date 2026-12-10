@@ -280,7 +280,7 @@ print_inner_summary() {
   ok "Secrets:    ${ENV_FILE} (0600) — ENCRYPTION_SECRET extern sichern!"
   ok "Log:        ${LOG_FILE}"
   echo "  Passkey geht nur ueber https oder localhost — Schnelltest:"
-  echo "    ssh -L ${PORT}:localhost:${PORT} root@<CT-IP>  ->  http://localhost:${PORT}"
+  echo "    ssh -L ${PORT}:<CT-IP>:${PORT} root@<Proxmox-Host-IP>  ->  http://localhost:${PORT}"
   echo ""
 }
 
