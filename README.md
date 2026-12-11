@@ -75,7 +75,12 @@ und gibt sie **nicht** im Log aus:
   (Änderung = alle Chats unlesbar) und **extern sichern** (Passwortmanager).
   Ansehen: `pct exec <CT-ID> -- cat /opt/connectchats/.env`
 - **`ACCESS_TOKEN`** — autorisiert KI-Apps am MCP-Endpunkt (`/mcp`) und schaltet die
-  erste Passkey-Erstellung frei.
+  erste Passkey-Erstellung frei. Wird vom Installer generiert — du musst ihn **nicht**
+  selbst erzeugen. Nur den Token ausgeben (auf dem Proxmox-Host):
+
+  ```bash
+  pct exec <CT-ID> -- grep '^ACCESS_TOKEN=' /opt/connectchats/.env | cut -d= -f2-
+  ```
 - **`POSTGRES_PASSWORD`** — nur für die interne DB-Verbindung.
 
 Beim Update bleiben alle drei Secrets unverändert erhalten (per Harness-Test abgesichert).

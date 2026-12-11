@@ -281,6 +281,8 @@ print_inner_summary() {
   ok "Log:        ${LOG_FILE}"
   echo "  Passkey geht nur ueber https oder localhost — Schnelltest:"
   echo "    ssh -L ${PORT}:<CT-IP>:${PORT} root@<Proxmox-Host-IP>  ->  http://localhost:${PORT}"
+  echo "  ACCESS_TOKEN anzeigen (fuer Passkey-Erstellung + MCP):"
+  echo "    grep '^ACCESS_TOKEN=' ${ENV_FILE} | cut -d= -f2-"
   echo ""
 }
 

@@ -607,7 +607,9 @@ a "curl vorhanden"
 a "DNS-Auflösung stabil"
 a "Verifikation bestanden"
 a "Installation abgeschlossen"
-a "http://10.0.0.42:8080"
+a "ACCESS_TOKEN anzeigen"
+a "grep '^ACCESS_TOKEN='" "$LOG"
+a "10.0.0.42:8080"
 a "restart: always" "$SB/opt/connectchats/docker-compose.yml"
 
 #==============================================================================

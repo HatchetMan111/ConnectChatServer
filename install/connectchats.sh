@@ -375,7 +375,7 @@ print_summary() {
   echo "║      Schnelltest vom PC:  ssh -L ${PORT}:${ip}:${PORT} root@<Proxmox-Host-IP>"
   echo "║      dann http://localhost:${PORT} öffnen → Passkey anlegen."
   echo "║      Dauerhaft: Reverse-Proxy (Caddy/NPM) + PUBLIC_URL=https://<domain>"
-  echo "║   2. ACCESS_TOKEN für MCP-KIs steht in der .env (s. u.) — kopieren!"
+  echo "║   2. ACCESS_TOKEN: vom Installer generiert — Abruf-Befehl UNTERHALB!"
   echo "║   3. In der UI WhatsApp/Telegram/Slack verlinken (QR / API-ID)."
   echo "║   4. DHCP-Reservierung für ${ip} im Router setzen."
   echo "╠══════════════════════════════════════════════════════════════════════╣"
@@ -385,6 +385,11 @@ print_summary() {
   echo "║   Status:           ${ONE_LINER} --status"
   echo "║   Deinstall:        ${ONE_LINER} --uninstall --yes"
   echo "╚══════════════════════════════════════════════════════════════════════╝"
+  echo
+  echo "    ACCESS_TOKEN anzeigen (für die erste Passkey-Erstellung + MCP-KIs):"
+  echo "      pct exec ${CT_ID} -- grep '^ACCESS_TOKEN=' ${APP_DIR}/.env | cut -d= -f2-"
+  echo "    (ENCRYPTION_SECRET nie ändern — bei Bedarf separat anzeigen:"
+  echo "      pct exec ${CT_ID} -- grep '^ENCRYPTION_SECRET=' ${APP_DIR}/.env | cut -d= -f2-)"
 }
 
 #--- Modi ---------------------------------------------------------------------
